@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fiap-medical-assistant"
+version = "0.1.0"
+description = "Assistente medico inteligente para o Tech Challenge FIAP Fase 3."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.7",
+  "typer>=0.12",
+  "rich>=13.7",
+  "streamlit>=1.35",
+  "langchain>=0.2",
+  "langchain-community>=0.2",
+  "langgraph>=0.2",
+  "chromadb>=0.5",
+  "sentence-transformers>=3.0",
+  "transformers>=4.44",
+  "datasets>=2.20",
+  "peft>=0.12",
+  "trl>=0.9",
+  "accelerate>=0.33",
+  "torch>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "ruff>=0.5"]
+
+[project.scripts]
+medical-assistant = "medical_assistant.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

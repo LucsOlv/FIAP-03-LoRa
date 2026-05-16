@@ -1,0 +1,31 @@
+{
+  "patients": [
+    {
+      "id": "PAC-001",
+      "name": "Paciente Sintetico A",
+      "age": 58,
+      "conditions": ["hipertensao", "diabetes tipo 2"],
+      "allergies": ["dipirona"],
+      "pending_exams": ["ECG", "troponina"],
+      "recent_notes": ["Dor toracica iniciada ha 2 horas", "Sudorese relatada"]
+    },
+    {
+      "id": "PAC-002",
+      "name": "Paciente Sintetico B",
+      "age": 42,
+      "conditions": ["asma"],
+      "allergies": [],
+      "pending_exams": ["radiografia de torax"],
+      "recent_notes": ["Dispneia aos esforcos", "Sem febre registrada"]
+    },
+    {
+      "id": "PAC-003",
+      "name": "Paciente Sintetico C",
+      "age": 70,
+      "conditions": ["insuficiencia cardiaca"],
+      "allergies": ["penicilina"],
+      "pending_exams": ["hemograma", "lactato", "culturas"],
+      "recent_notes": ["Febre e hipotensao em observacao", "Risco de sepse deve ser avaliado"]
+    }
+  ]
+}
